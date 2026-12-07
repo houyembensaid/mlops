@@ -1,0 +1,13 @@
+
+pandas
+numpy
+scikit-learn
+joblib
+prefect
+black
+pylint
+bandit
+pytest
+mlflow==3.18.0
+fastapi
+uvicorn

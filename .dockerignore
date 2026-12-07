@@ -1,0 +1,5 @@
+*
+!app.py
+!model.joblib
+!scaler.joblib
+!requirements-docker.txt

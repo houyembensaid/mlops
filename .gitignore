@@ -1,0 +1,12 @@
+venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+*.log
+nohup.out
+.env
+mlflow.db
+mlartifacts/
+*.whl
+*.bak
+*.bak2
